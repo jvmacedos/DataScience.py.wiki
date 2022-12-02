@@ -4,4 +4,4 @@
 
 ***
 
-> Nessa atividade utilizei algumas bibliotecas, sendo elas: Pandas, NumPy, Seaborn e Matplotlib. Além disso, todos os dados utilizados nessa atividade foram retirados do site <a href="https://www.kaggle.com/datasets/CooperUnion/cardataset">Kaggle</a>, podendo serem instalados e utilizados.
+> Nessa atividade utilizei algumas bibliotecas, sendo elas: Pandas, NumPy, Seaborn e Matplotlib. Além disso, todos os dados utilizados nessa atividade foram retirados do site <a href="https://www.kaggle.com/datasets/CooperUnion/cardataset">Kaggle</a>, podendo serem instalados e utilizados. Todos os dados dessa atividade estão salvos nos arquivos desse repositório aqui no GitHub como <a href="https://github.com/jvmacedos/DataScience.py/blob/main/DataAnalysis.ipynb">DataAnalysis.ipynb</a>
